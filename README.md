@@ -9,8 +9,6 @@
 | `app.py` | التطبيق نفسه (Flask + gunicorn) |
 | `requirements.txt` | المكتبات |
 | `Dockerfile` | طريقة بناء الصورة |
-| `.dockerignore` | ملفات مش هتتبعت للـ build |
-| `.gitignore` | ملفات مش هتترفع على GitHub |
 
 ## 1) تشغيل Docker
 
